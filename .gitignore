@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# C++ build
+cpp/build/
+*.o
+*.a
+*.so
+*.dylib
+emb_ai_main
+emb_ai_tests
+
+# Models & data
+models/*.onnx
+models/*.onnx.data
+models/*.engine
+*.jpg
+*.png
+!docs/*.png
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
